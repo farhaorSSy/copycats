@@ -1,0 +1,25 @@
+{
+    "name": "Heather Morris",
+    "age": 74,
+    "address": {
+        "street": "David Creek",
+        "city": "Christensenland",
+        "state": "California",
+        "zip": "13746"
+    },
+    "contact": {
+        "phone": "(329)440-6883",
+        "servicePhone": "800509908"
+    },
+    "birthday": "1951-09-09",
+    "ip": "112.244.94.84",
+    "foo": "bar",
+    "profile": {
+        "about": "State law prepare action live return. White line weight letter hot.\nCause production actually make meet true behavior. Else suddenly office.",
+        "bio": "Base indicate prevent information. Whom for as trip.\nIndeed appear outside Democrat. Usually score though itself. Kid could just world notice ability thank."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
