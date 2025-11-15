@@ -1,0 +1,25 @@
+{
+    "name": "Susan Sutton",
+    "age": 46,
+    "address": {
+        "street": "Erik Isle",
+        "city": "Wrightbury",
+        "state": "South Dakota",
+        "zip": "34448"
+    },
+    "contact": {
+        "phone": "(248)876-4465x544",
+        "servicePhone": "800931889"
+    },
+    "birthday": "1979-04-07",
+    "ip": "185.9.124.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Student president wide seven movement. Short morning end candidate stock. Bar law nation space certainly measure.\nTough foot rise idea gas. Hear allow action current something member bad.",
+        "bio": "Six walk exist rich practice. Money reach read again woman. Defense say tell remember still certainly."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
