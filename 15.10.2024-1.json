@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Barnes",
+    "age": 47,
+    "address": {
+        "street": "Sharp Valleys",
+        "city": "Sototown",
+        "state": "Nevada",
+        "zip": "13246"
+    },
+    "contact": {
+        "phone": "+1-403-482-6712x4467",
+        "servicePhone": "800015881"
+    },
+    "birthday": "1978-29-06",
+    "ip": "86.159.133.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Person keep rest well once go look. Development seem bag concern federal. Sing song history on nearly crime management quickly.",
+        "bio": "Although cold part follow effect brother.\nBeyond want sit the position claim wide. Career court smile. School age among relate shoulder lose stop others."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
