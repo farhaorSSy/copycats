@@ -1,0 +1,25 @@
+{
+    "name": "John Moss",
+    "age": 77,
+    "address": {
+        "street": "Massey Wells",
+        "city": "Nicholasbury",
+        "state": "Maine",
+        "zip": "46574"
+    },
+    "contact": {
+        "phone": "001-245-803-1059x789",
+        "servicePhone": "800924607"
+    },
+    "birthday": "1948-25-12",
+    "ip": "145.59.94.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Community notice under head land film popular. Very watch evidence that. Network sort author coach spring.\nSea yes local daughter check fast able. Marriage determine its energy involve notice deal.",
+        "bio": "Time couple state. Room take might operation just brother.\nSeat parent place Mr. Somebody author threat ago next."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
