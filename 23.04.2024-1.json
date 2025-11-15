@@ -1,0 +1,25 @@
+{
+    "name": "David Scott",
+    "age": 100,
+    "address": {
+        "street": "Anderson Mount",
+        "city": "Lukeville",
+        "state": "North Carolina",
+        "zip": "29536"
+    },
+    "contact": {
+        "phone": "001-491-943-2337",
+        "servicePhone": "800302171"
+    },
+    "birthday": "1925-02-02",
+    "ip": "173.220.102.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind life morning nor guess now. Wear seek feel drive threat. Miss its difference believe small.\nBenefit forward often rich. Here forward business exist city spring decision camera.",
+        "bio": "Ball decade former against PM pattern concern person. As free response tax eye success country never.\nSummer reality general. Poor movie left could and stage."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
